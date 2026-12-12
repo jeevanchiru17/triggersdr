@@ -1,0 +1,11 @@
+langgraph
+langchain-core
+langchain-google-genai
+tavily-python
+firecrawl-py
+pydantic>=2
+streamlit
+python-dotenv
+httpx
+beautifulsoup4
+pandas
