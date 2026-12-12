@@ -41,7 +41,7 @@ st.title("🎯 TriggerSDR")
 st.caption("AI SDRs churned because they spammed and hallucinated. TriggerSDR only writes when there's a fresh "
            "signal, and only says what it can cite.")
 
-company = st.text_input("Company name", placeholder="Type any real company, e.g. one that just raised")
+company = st.text_input("Company name", placeholder="Type a real company name, e.g. Razorpay")
 override = True
 if company and crm_contacted(company):
     st.warning(f"**{company} is already in the CRM** (contact-history check). Running again may double-contact them.")
