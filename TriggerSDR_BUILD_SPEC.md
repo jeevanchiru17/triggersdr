@@ -1,6 +1,6 @@
 # TriggerSDR — Build Spec
 
-> Hand this file to your IDE agent (Claude Code / Copilot). Keep scope tight: working demo > features.
+> Hand this file to your IDE agent (Copilot). Keep scope tight: working demo > features.
 
 ## ⚠️ Read first: today's real constraints (override anything below)
 

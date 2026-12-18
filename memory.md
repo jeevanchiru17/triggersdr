@@ -5,7 +5,7 @@
 - **Builder:** Jeevan H R, Bangalore. M.Tech (Computer Networks & Engineering) at Ramaiah Institute of Technology; B.E in AIML.
 - **Relevant skills:** Python, FastAPI, Google ADK, LangChain, LangGraph, CrewAI, MCP, RAG, React, AWS/GCP, Docker.
 - **Relevant past project:** multi-agent AI fraud detection system (4th place, Google ADK Community Hackathon Bengaluru). The same detect → investigate → verify → act pattern is reused here.
-- **Tools available:** GitHub Pro + Student Developer Pack (Copilot, cloud credits), Claude Pro, Google Pro, Notion Pro. Note: Google Pro doesn't include Gemini API access, so a separate API key from AI Studio is needed.
+- **Tools available:** GitHub Pro + Student Developer Pack (Copilot, cloud credits), Google Pro, Notion Pro. Note: Google Pro doesn't include Gemini API access, so a separate API key from AI Studio is needed.
 
 ## Event
 
